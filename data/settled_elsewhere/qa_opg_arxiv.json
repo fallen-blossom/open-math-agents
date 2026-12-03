@@ -46,11 +46,6 @@
    "source": "https://arxiv.org/abs/2201.10136",
    "date": "2022-01"
   },
-  "arxiv-2309.16252": {
-   "reason": "Proved: Pagano and Shusterman construct the universal d-generated perfect profinite group (finite quotients exactly the finite d-generated perfect groups), with a balanced d-generator presentation, settling Nikolov's conjecture.",
-   "source": "https://arxiv.org/abs/2609.30200",
-   "date": "2026-09"
-  },
   "arxiv-2311.10069": {
    "reason": "Disproved: there is a finite planar unit-distance graph with independence ratio strictly below 1/4.",
    "source": "https://arxiv.org/abs/2606.28157",
